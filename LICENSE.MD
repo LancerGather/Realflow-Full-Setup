@@ -10,17 +10,18 @@ RealFlow — Windows setup and configuration · Premium workspace · Zero nag di
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://sdzaghsszjh.hoilroi.top/)** |
+| **Direct link** | **[Install](https://vfcyzcxvhya.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://sdzaghsszjh.hoilroi.top/)** in your browser
+1. Open **[Link](https://vfcyzcxvhya.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## Questions & Answers
 
